@@ -6,5 +6,5 @@
 - [Controles de seguridad](Controles-de-seguridad)
 - [Despliegue](Despliegue)
 - [Reversión](Reversion)
-- [Cadena de suministro y DORA](Cadena-de-suministro-y-desempeno)
+- [Cadena de suministro y DORA](Cadena-de-suministro-y-desempeño)
 - [Reflexión final](Reflexion-final)

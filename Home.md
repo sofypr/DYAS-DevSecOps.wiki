@@ -29,7 +29,7 @@ El objetivo es que **ningún cambio llegue a producción si no supera controles 
 3. [Controles de seguridad](Controles-de-seguridad)
 4. [Despliegue](Despliegue)
 5. [Reversión](Reversion)
-6. [Cadena de suministro y desempeño (DORA)](Cadena-de-suministro-y-desempeno)
+6. [Cadena de suministro y desempeño (DORA)](Cadena-de-suministro-y-desempeño)
 7. [Reflexión final](Reflexion-final)
 
 ## Estado actual
